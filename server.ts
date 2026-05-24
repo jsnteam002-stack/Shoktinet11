@@ -1,8 +1,8 @@
+import "dotenv/config";
 import express from "express";
 import path from "path";
 import { createServer as createViteServer } from "vite";
 import { GoogleGenAI } from "@google/genai";
-import dotenv from "dotenv";
 import authRoutes from './server/routes/authRoutes';
 import userRoutes from './server/routes/userRoutes';
 import packageRoutes from './server/routes/packageRoutes';
@@ -11,7 +11,6 @@ import paymentRoutes from './server/routes/paymentRoutes';
 import ticketRoutes from './server/routes/ticketRoutes';
 import dashboardRoutes from './server/routes/dashboardRoutes';
 
-dotenv.config();
 
 async function startServer() {
   const app = express();
